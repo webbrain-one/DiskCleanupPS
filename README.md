@@ -1,3 +1,5 @@
+
+
 # DiskCleanupPS
 A binary PowerShell module containing cmdlets for performing various disk cleanup tasks.
 
@@ -15,6 +17,7 @@ Get-FileSystemItemSize
 Get-UserProfile
 Invoke-CCleaner
 New-NtfsCompressionOptions
+Remove-RecycleBinContent
 Remove-TempFiles
 Set-NtfsCompression
 ```
